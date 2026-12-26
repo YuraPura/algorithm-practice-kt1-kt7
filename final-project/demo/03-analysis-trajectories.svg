@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="345" viewBox="0 0 1000 345">
+<rect width="100%" height="100%" rx="12" fill="#111827"/>
+<rect width="1000" height="55" rx="12" fill="#243044"/>
+<text x="20" y="33" font-family="monospace" font-size="18" fill="#E2E8F0">LearnHub | BR-6 / BR-7 | фактический вывод Java</text>
+<g font-family="DejaVu Sans Mono, monospace" font-size="16" xml:space="preserve">
+<text x="20" y="80" fill="#7DD3FC">BR-6. Аналитика активности</text>
+<text x="20" y="104" fill="#D1D5DB">Окно [2, 7, 4, 9, 1], k=2: Window[start=2, length=2, sum=13]</text>
+<text x="20" y="128" fill="#D1D5DB">Сквозной сценарий: каталог -&gt; рейтинг 70..90 -&gt; пара, цель 170</text>
+<text x="20" y="152" fill="#D1D5DB">Pair[first=83, second=83, sum=166]</text>
+<text x="20" y="176" fill="#D1D5DB"></text>
+<text x="20" y="200" fill="#7DD3FC">BR-7. Траектории</text>
+<text x="20" y="224" fill="#D1D5DB">N=32: наивный = 3524578 (9.3548 мс), мемоизация = 3524578 (0.0277 мс)</text>
+<text x="20" y="248" fill="#D1D5DB">Для 80 модулей: 37889062373143906</text>
+<text x="20" y="272" fill="#D1D5DB">Пограничный случай N=0: 1</text>
+<text x="20" y="296" fill="#D1D5DB">Некорректный ввод обработан: Размер окна должен быть от 1 до числа дней</text>
+</g>
+</svg>
